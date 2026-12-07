@@ -1,0 +1,15 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/haggard_estilo1/haggard_estilo1"
+	"$bumpmap" "models/haggard_estilo1/haggard_estilo1_normal"
+	"$alphatest" "1"
+	"$alphatestreference" "0.45"
+	"$nocull" "1"
+	"$halflambert" "1"
+	"$phong" "1"
+	"$phongexponent" "8"
+	"$phongboost" "0.45"
+	"$rimlight" "1"
+	"$rimlightexponent" "2"
+	"$rimlightboost" "0.25"
+}
