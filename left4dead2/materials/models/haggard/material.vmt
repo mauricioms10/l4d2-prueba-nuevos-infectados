@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+$baseTexture "models\haggard/Material"
+$bumpmap "models\haggard\Material_normal"
+
+}
